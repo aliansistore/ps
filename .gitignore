@@ -7,3 +7,5 @@ Thumbs.db
 *.log
 *.tmp
 assets/products-cache.json
+.netlify
+Bonus Tutorial Download-*.zip
